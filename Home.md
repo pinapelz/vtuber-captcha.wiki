@@ -1,1 +1,1 @@
-Welcome to the vtuber-captcha wiki!
+Welcome to the Wiki! This is a work in progress, please use the side bar to navigate
