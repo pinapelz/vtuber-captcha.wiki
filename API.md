@@ -1,3 +1,5 @@
+The base URL or the API currently is: `https://vtuber-captcha.vercel.app/api`
+
 Below are the current API endpoints supported:
 [Authenticating Against the API](https://github.com/pinapelz/vtuber-captcha/wiki/Authenticating-Answers-Against-the-API)
 
