@@ -1,5 +1,5 @@
 Below are the current API endpoints supported:
-[Authenticating Against the API](placeholder)
+[Authenticating Against the API](https://github.com/pinapelz/vtuber-captcha/wiki/Authenticating-Answers-Against-the-API)
 
 ## `/affiliation/<org>`
 Returns a captcha asking user to identify which of the VTubers are affiliated with a particular organization or group
